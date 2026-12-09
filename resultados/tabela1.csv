@@ -1,0 +1,5 @@
+Corpus,n,falsas,verdadeiras,Macro-F1 A,Macro-F1 B,Acurácia A,Acurácia B
+Externo,300,148,152,87.4,91.6,87.7,91.7
+FakeTrue.Br,601,356,245,67.9,99.1,71.4,99.2
+MuMiN-PT,281,268,13,46.8,59.8,63.0,95.0
+Total,1182,772,410,71.5,95.8,73.5,96.3
